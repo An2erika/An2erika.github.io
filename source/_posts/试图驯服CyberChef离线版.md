@@ -61,7 +61,7 @@ t().importScripts(`${t().docURL}/modules/`${r}.js`)
 
 但是那串数据刚好是 Base64 或者十六进制，这些在内存里的操作他就能推出来(￣ ‘i ￣;)
 
-## 六、官方的态度：这不是 bug，这是特性
+## 六、666特性来了
 
 早有人提过issue：https://github.com/gchq/CyberChef/issues/2785——本地模式解析 X.509 证书，齿轮转半天没结果。
 维护者的回应则是“从本地文件系统运行**从来不是**官方支持的行为”，so won't Fix  (′д｀σ)σ气笑了
